@@ -2,24 +2,24 @@
  "parts": [
   {
    "file": "words-part-1.txt",
-   "bytes": 193930
+   "bytes": 1019930
   },
   {
    "file": "words-part-2.txt",
-   "bytes": 189725
+   "bytes": 1016742
   },
   {
    "file": "words-part-3.txt",
-   "bytes": 195940
+   "bytes": 1035376
   },
   {
    "file": "words-part-4.txt",
-   "bytes": 196463
+   "bytes": 1057613
   },
   {
    "file": "words-part-5.txt",
-   "bytes": 186887
+   "bytes": 1038028
   }
  ],
- "total_words": 99227
+ "total_words": 497682
 }
